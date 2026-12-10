@@ -1,0 +1,12 @@
+# Python 3.12. Exact versions used to produce the published results.
+pandas==2.2.3
+numpy==2.2.3
+scipy==1.15.2
+statsmodels==0.14.6
+scikit-learn==1.6.1
+matplotlib==3.10.0
+plotly==7.2.0
+# report PDF (scripts/build_report_pdf.py; also needs Google Chrome)
+Markdown==3.11.4
+# tests
+pytest==9.2.0

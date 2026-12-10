@@ -1,0 +1,28 @@
+# Derived data: rebuilt by `python run_all.py`
+data/processed/
+
+# Databases and large or temporary files
+*.db
+*.sqlite
+*.zip
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Private workspace material (never publish)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+_private/
+.env
