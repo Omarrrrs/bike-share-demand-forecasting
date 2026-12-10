@@ -1,0 +1,9 @@
+season,season_name,day_class,n_days,mean_daily_rentals,busiest_hour,mean_rentals_busiest_hour,median_daily_peak_hour_rentals,p90_daily_peak_hour_rentals,max_daily_peak_hour_rentals,share_in_peak_hours_pct
+1,Winter,Working day,60,3797.0,08:00,448.0,496.0,622.0,801,53.1
+2,Spring,Working day,64,6149.0,17:00,706.0,744.0,847.0,957,52.7
+3,Summer,Working day,65,7006.0,17:00,797.0,843.0,899.0,977,52.8
+4,Fall,Working day,61,5892.0,17:00,675.0,693.0,922.0,967,53.0
+1,Winter,Non-working day,31,3016.0,15:00,286.0,267.0,509.0,690,66.9
+2,Spring,Non-working day,28,6347.0,13:00,537.0,608.0,691.0,730,63.3
+3,Summer,Non-working day,29,6418.0,12:00,536.0,569.0,705.0,783,60.1
+4,Fall,Non-working day,28,5574.0,13:00,505.0,534.0,745.0,776,65.0

@@ -1,0 +1,36 @@
+check,table,result,passed,detail
+Row count,day,731,True,Readme.txt states 731 days
+Row count,hour,17379,True,"Readme.txt states 17,379 hours"
+Date range,day,2011-01-01 to 2012-12-31,True,
+Missing cells (NaN),day,0,True,
+Missing cells (NaN),hour,0,True,
+Duplicate keys (dteday),day,0,True,
+"Duplicate keys (dteday, hr)",hour,0,True,
+instant is a 1..n row index,both,True,True,
+cnt == casual + registered (violations),day,0,True,
+Negative counts,day,0,True,
+"Normalised weather outside [0, 1]",day,0,True,
+yr / mnth consistent with date (violations),day,0,True,
+cnt == casual + registered (violations),hour,0,True,
+Negative counts,hour,0,True,
+"Normalised weather outside [0, 1]",hour,0,True,
+yr / mnth consistent with date (violations),hour,0,True,
+Daily totals == sum of hourly rows (days that differ),day vs hour,0,True,"cnt, casual and registered compared for all 731 days"
+"Daily weather == mean of hourly weather (max abs diff, normalised)",day vs hour,5.2e-07,True,Daily weather values are averages of hourly values
+Daily weathersit == rounded mean of hourly weathersit (share of days),day vs hour,0.9973,True,Derivation not documented; inferred from the data
+weekday coding is 0 = Sunday (violations),day,0,True,2011-01-01 (a Saturday) is coded 6
+workingday == weekday and not holiday (violations),day,0,True,
+Holidays falling on a weekend,day,0,True,Observed holidays are flagged on the weekday they were observed
+Holiday flags vs US federal holiday calendar (pandas),day,21 flagged; 2 not federal; 0 federal not flagged,True,"Flagged but not federal: 2011-04-15, 2012-04-16; federal but not flagged: none"
+Hourly calendar fields match daily file (violations),hour,0,True,
+Season coding: months in season 1,day,"[1, 2, 3, 12]",True,Season 1 = winter (UCI page); Readme.txt says 1 = spring. Season changes: Winter from 2011-01-01; Spring from 2011-03-21; Summer from 2011-06-21; Fall from 2011-09-23; Winter from 2011-12-21; Spring from 2012-03-21; Summer from 2012-06-21; Fall from 2012-09-23; Winter from 2012-12-21
+Absent date-hours in hour.csv,hour,165,True,17544 possible; 76 days affected
+Absent date-hours falling between 02:00 and 05:59,hour,98,True,The lowest-demand hours of the day
+Absent date-hours by year,hour,2011: 115; 2012: 50,True,
+Hours with 0 rentals among rows present,hour,0,True,Minimum hourly cnt is 1; 590 present hours have 1-3 rentals. Zero-rental hours appear to be omitted rather than recorded as 0 (inference)
+Humidity recorded as 0 %,hour,22,True,All on 2011-03-10
+Humidity recorded as 0 %,day,1,True,Physically implausible daily mean
+Wind speed recorded as 0,hour,2180,True,Calm or a missing-value code: cannot be distinguished
+Apparent temp > 5 C below air temp while air temp > 15 C (hours),hour,24,True,Not physically plausible (no wind chill when warm): 2012-08-17: 24 h
+Apparent temp > 10 C above air temp (hours),hour,13,True,"Hot, humid hours; plausible heat-index effect: 2011-07-21: 7 h; 2011-07-22: 6 h"
+weathersit = 4 (heavy rain/snow),hour,3,True,day file: 0 days

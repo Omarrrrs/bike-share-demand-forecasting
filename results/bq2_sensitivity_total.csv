@@ -1,0 +1,10 @@
+label,linear_temp,main,main_all_days,no_weather,season_controls
++10 percentage points humidity,-3.7,-5.0,-7.0,,-4.9
++10 units wind speed,-11.3,-12.6,-16.4,,-12.0
+Light rain or snow vs clear,-55.4,-55.5,-58.5,,-55.8
+Mist / cloudy vs clear,-8.5,-8.5,-7.3,,-8.6
+Public holiday vs working day,-21.6,-18.7,-22.0,-15.6,-18.1
+Temperature slope at 20 C (per 1 C),3.2,0.6,1.0,,0.9
+Temperature squared (curvature),,-0.2,-0.2,,-0.2
+Weekend vs working day,-4.6,-4.3,-4.7,-5.6,-4.1
+Year 2012 vs 2011,62.2,58.2,54.1,73.3,57.5

@@ -1,0 +1,7 @@
+window,comparison,horizon,n_origins,mean_mae_difference,ci95_low,ci95_high,share_origins_chosen_better
+holdout,ets minus ma28,1-14,23,25.024,-41.932,100.45,0.609
+holdout,ets minus sarimax_wx,1-14,23,194.563,43.122,385.769,0.261
+holdout,ets minus reg_wx,1-14,23,245.477,75.681,495.308,0.217
+full_2012,ets minus ma28,1-14,49,-34.002,-116.72,32.178,0.673
+full_2012,ets minus sarimax_wx,1-14,49,200.584,94.567,321.539,0.265
+full_2012,ets minus reg_wx,1-14,49,78.688,-79.222,244.119,0.408

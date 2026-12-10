@@ -1,0 +1,5 @@
+year,day_class,n_days,casual,registered,cnt,casual_share_pct
+2011,Non-working day,115,1120.9,2243.0,3363.8,33.3
+2011,Working day,250,473.4,2951.6,3425.1,13.8
+2012,Non-working day,116,1619.3,3668.9,5288.2,30.6
+2012,Working day,250,739.7,5004.9,5744.6,12.9

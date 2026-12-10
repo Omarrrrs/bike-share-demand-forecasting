@@ -1,0 +1,2 @@
+selected_model,selected_label,best_benchmark,selection_rule,ets_spec,sarima_spec,n_origins,first_origin,last_origin,n_selection_origins,n_holdout_origins
+ets,ETS with weekly seasonality,ma28,"lowest WAPE, days 1-14, calendar-only and benchmark models, selection window (origins whose 28-day horizon ends by 2012-06-30)","ETS(A,N,A)","(1,1,1)(1,1,1)7",49,2011-12-31,2012-12-01,23,23

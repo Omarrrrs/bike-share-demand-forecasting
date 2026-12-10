@@ -1,0 +1,12 @@
+step,table,operation,rows_before,rows_after,records_affected,note
+1,daily,Load day.csv; parse dteday as date,731,731,0,No rows removed
+2,daily,Convert normalised weather to physical units (UCI formulas),731,731,731,temp_c = 47*temp - 8; atemp_c = 66*atemp - 16; hum_pct = 100*hum; wind = 67*windspeed
+3,daily,"Humidity 0 % set to missing, then linearly interpolated from adjacent days",731,731,1,2011-03-10; flagged in flag_hum_interpolated
+4,daily,Flag apparent temperature > 5 C below air temperature on days above 15 C,731,731,1,Flag only; atemp is not used in any model
+5,daily,"Decode season (1 = winter), weekday (0 = Sunday), weather labels, day type",731,731,0,Labels added; codes kept
+6,daily,Flag days unexplained by calendar and weather (|robust z| > 5); retained,731,731,15,"Used for sensitivity analysis, not deleted"
+7,hourly,Load hour.csv; parse dteday as date,17379,17379,0,No rows removed
+8,hourly,Convert normalised weather to physical units (UCI formulas),17379,17379,17379,
+9,hourly,Humidity 0 % set to missing (not imputed: hourly weather is not modelled),17379,17379,22,
+10,hourly,Complete the 731 x 24 date-hour grid; absent hours get 0 rentals,17379,17544,165,Consistent with day.csv totals (absent hours contribute 0); weather left missing
+11,hourly,Attach calendar fields from the daily table (many-to-one join),17544,17544,0,Join validated many_to_one; row count unchanged

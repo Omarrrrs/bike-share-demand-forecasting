@@ -1,0 +1,5 @@
+day_class,period,peak_hours,n_peak_hours,flat_share_of_peak_hours_pct,share_of_daily_rentals_in_peak_pct,registered_share_of_peak_rentals_pct,busiest_hour,busiest_hour_share_pct,peak_to_average_hour_ratio,n_days
+Working day,2011-2012,"07:00-08:59, 16:00-19:59",6,25.0,52.7,90.5,17:00,11.43,2.74,500
+Working day,2012,"07:00-08:59, 16:00-19:59",6,25.0,52.9,90.9,17:00,11.43,2.74,250
+Non-working day,2011-2012,11:00-18:59,8,33.3,63.1,64.5,13:00,8.61,2.07,231
+Non-working day,2012,11:00-18:59,8,33.3,63.3,65.4,13:00,8.61,2.07,116

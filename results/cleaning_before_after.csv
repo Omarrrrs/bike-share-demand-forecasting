@@ -1,0 +1,11 @@
+table,measure,raw,clean,difference
+daily,rows,731,731,0
+daily,sum of cnt,3292679,3292679,0
+daily,sum of casual,620017,620017,0
+daily,sum of registered,2672662,2672662,0
+daily,missing humidity values,1,0,-1
+hourly,rows,17379,17544,165
+hourly,sum of cnt,3292679,3292679,0
+hourly,sum of casual,620017,620017,0
+hourly,sum of registered,2672662,2672662,0
+hourly,missing humidity values,22,187,165

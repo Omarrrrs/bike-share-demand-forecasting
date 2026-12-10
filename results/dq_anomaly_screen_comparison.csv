@@ -1,0 +1,5 @@
+method,threshold,days_flagged
+"STL residual (trend + weekly), robust z",3.5,118
+"STL residual (trend + weekly), robust z",5.0,85
+"Calendar + weather regression residual, robust z",3.5,30
+"Calendar + weather regression residual, robust z",5.0,15

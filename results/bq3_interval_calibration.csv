@@ -1,0 +1,4 @@
+model,window,horizon,model_coverage80,calibrated_coverage80,model_coverage95,calibrated_coverage95,model_width80,calibrated_width80
+ets,holdout,1-14,0.7764,0.8478,0.8975,0.9689,2519.6473,4127.1401
+ets,holdout,15-28,0.7671,0.7888,0.913,0.9348,2985.3364,4916.4301
+ets,holdout,1-28,0.7717,0.8183,0.9053,0.9519,2752.4918,4521.7851

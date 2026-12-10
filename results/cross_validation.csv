@@ -1,0 +1,36 @@
+metric,primary_value,independent_value,independent_method,abs_difference,tolerance,match
+Total rentals 2011,1243103.0,1243103.0,SQL (sqlite3) on raw CSV,0.0,1243.103,True
+Total rentals 2012,2049576.0,2049576.0,SQL (sqlite3) on raw CSV,0.0,2049.576,True
+YoY growth 2012 vs 2011 (%),64.88,64.87579870694545,SQL (sqlite3) on raw CSV,0.004201293054549637,0.051,True
+Casual share of rentals 2012 (%),18.19,18.18742022740313,SQL (sqlite3) on raw CSV,0.0025797725968708107,0.051,True
+Casual share of rentals 2011-2012 (%),18.830168382645255,18.830168382645255,SQL (sqlite3) on raw CSV,0.0,0.018830168382645254,True
+Days where daily total differs from hourly sum,0.0,0.0,SQL (sqlite3) on raw CSV,0.0,0.001,True
+Rows in hour table,17379.0,17379.0,SQL (sqlite3) on raw CSV,0.0,17.379,True
+"Regression (total, main): year 2012 coefficient",0.458912,0.4589118670785899,NumPy least squares on raw CSV,1.3292141010090575e-07,1e-06,True
+"Regression (total, main): temperature slope at 20 C",0.006276,0.006276312693178881,NumPy least squares on raw CSV,3.1269317888032305e-07,1e-06,True
+"Regression (total, main): light rain/snow coefficient",-0.810495,-0.8104948151177865,NumPy least squares on raw CSV,1.8488221342760625e-07,1e-06,True
+"Regression (total, main): n observations",716.0,716.0,NumPy least squares on raw CSV,0.0,0.716,True
+Working day: share of rentals in peak hours (%),52.7,52.68516539362504,SQL (sqlite3) on raw CSV,0.014834606374961368,0.051,True
+Working day: busiest-hour share (%),11.43,11.43425477990412,SQL (sqlite3) on raw CSV,0.004254779904119488,0.051,True
+Non-working day: share of rentals in peak hours (%),63.1,63.13571649226358,SQL (sqlite3) on raw CSV,0.035716492263581756,0.051,True
+Non-working day: busiest-hour share (%),8.61,8.607784505967894,SQL (sqlite3) on raw CSV,0.002215494032105525,0.051,True
+snaive7 holdout days 1-14: MAE,1061.18944,1061.1894409937888,NumPy re-implementation of backtest on raw CSV,9.937887170963222e-07,1.0611894400000002,True
+snaive7 holdout days 1-14: WAPE (%),16.608,16.608300772373983,NumPy re-implementation of backtest on raw CSV,0.00030077237398273837,0.016608,True
+snaive7 holdout days 15-28: MAE,1211.36335,1211.363354037267,NumPy re-implementation of backtest on raw CSV,4.0372669900534675e-06,1.21136335,True
+snaive7 holdout days 15-28: WAPE (%),19.679,19.678829539004855,NumPy re-implementation of backtest on raw CSV,0.00017046099514317348,0.019679,True
+ma28 holdout days 1-14: MAE,899.124,899.1240017746229,NumPy re-implementation of backtest on raw CSV,1.7746228877513204e-06,0.899124,True
+ma28 holdout days 1-14: WAPE (%),14.072000000000001,14.07187187911424,NumPy re-implementation of backtest on raw CSV,0.00012812088576019676,0.014072000000000001,True
+ma28 holdout days 15-28: MAE,1090.49468,1090.494676131322,NumPy re-implementation of backtest on raw CSV,3.868678049911978e-06,1.09049468,True
+ma28 holdout days 15-28: WAPE (%),17.715,17.715294732384976,NumPy re-implementation of backtest on raw CSV,0.0002947323849760153,0.017715,True
+ets holdout days 1-14: MAE,924.14839,924.1484037267081,NumPy re-scoring of saved forecasts,1.3726708175454405e-05,0.9241483899999999,True
+ets holdout days 1-14: WAPE (%),14.463999999999999,14.463519947040545,NumPy re-scoring of saved forecasts,0.0004800529594533032,0.014464,True
+ets holdout days 1-14: bias (%),1.532,1.5324604614607698,NumPy re-scoring of saved forecasts,0.0004604614607697233,0.0015320000000000002,True
+ets holdout days 15-28: MAE,1079.08208,1079.082111801242,NumPy re-scoring of saved forecasts,3.180124213031377e-05,1.0790820799999998,True
+ets holdout days 15-28: WAPE (%),17.53,17.52989544049946,NumPy re-scoring of saved forecasts,0.00010455950054222285,0.051,True
+ets holdout days 15-28: bias (%),5.390000000000001,5.389528611969478,NumPy re-scoring of saved forecasts,0.00047138803052249045,0.051,True
+ets full_2012 days 1-14: MAE,912.88425,912.8842711370264,NumPy re-scoring of saved forecasts,2.1137026465112285e-05,0.91288425,True
+ets full_2012 days 1-14: WAPE (%),15.834000000000001,15.833530376406209,NumPy re-scoring of saved forecasts,0.00046962359379243424,0.015834,True
+ets full_2012 days 1-14: bias (%),-0.436,-0.4356162686447161,NumPy re-scoring of saved forecasts,0.00038373135528391167,0.001,True
+ets full_2012 days 15-28: MAE,1057.47183,1057.4718425655974,NumPy re-scoring of saved forecasts,1.2565597444336163e-05,1.05747183,True
+ets full_2012 days 15-28: WAPE (%),18.243000000000002,18.242933351775125,NumPy re-scoring of saved forecasts,6.664822487678634e-05,0.018243000000000002,True
+ets full_2012 days 15-28: bias (%),-0.97,-0.9697594477520919,NumPy re-scoring of saved forecasts,0.00024055224790808794,0.051,True

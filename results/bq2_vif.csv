@@ -1,0 +1,10 @@
+term,label,vif
+"C(day_type, Treatment('Working day'))[T.Holiday]",Public holiday vs working day,1.04
+"C(day_type, Treatment('Working day'))[T.Weekend]",Weekend vs working day,1.03
+C(weathersit)[T.2],Mist / cloudy vs clear,1.67
+C(weathersit)[T.3],Light rain or snow vs clear,1.32
+yr2012,Year 2012 vs 2011,1.07
+tc,Temperature slope at 20 C (per 1 C),11.85
+I(tc ** 2),Temperature squared (curvature),5.29
+hum10,+10 percentage points humidity,2.28
+wind10,+10 units wind speed,1.23

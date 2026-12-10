@@ -1,0 +1,7 @@
+variable,formula,share_within_0.05_of_whole_number,min,max,distinct_values
+temp,UCI page: 47*x - 8,0.1323,-7.06,39.0,50
+temp,Readme.txt: 41*x,0.0965,0.82,41.0,50
+atemp,UCI page: 66*x - 16,1.0,-16.0,50.0,65
+atemp,Readme.txt: 50*x,0.0737,0.0,50.0,65
+hum,both: 100*x,1.0,0.0,100.0,89
+windspeed,both: 67*x,1.0,0.0,57.0,30
